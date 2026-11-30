@@ -52,6 +52,14 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdunahari&amp;bg_color=101012&amp;color=f4efec&amp;line=e52a71&amp;point=f4efec&amp;hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
 </p>
 
+<!-- MAGENTA SNAKE ANIMATION -->
+
+<p align="center">
+  <img src="./assets/snake.svg"
+       width="100%"
+       alt="GitHub Contribution Snake"/>
+</p>
+
 <!-- 08 / THE CONNECTION -->
 
 <p align="center">
