@@ -1,0 +1,41 @@
+
+name: Premium Black Edition - Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Magenta Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: abdunahari
+          outputs: |
+            assets/snake.svg?palette=github-dark&color_snake=#FF167D&color_dots=#181417,#420D28,#80133D,#D51C60,#FF83B1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update Premium Black Edition Snake"
+            git push
+          fi
