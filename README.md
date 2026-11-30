@@ -1,114 +1,47 @@
-<p align="center">
-  <img src="./assets/hero.svg"
-       width="100%"
-       alt="Abdullah Al-Nahari"/>
-</p>
 
-<h1 align="center">Hi 👋, I'm Abdullah Al-Nahari</h1>
+<!-- MAGENTA DEVELOPER PROFILE -->
 
-<h3 align="center">
-Full-Stack Web Developer | Laravel • PHP • MySQL • JavaScript
-</h3>
+<table width="100%">
+<tr>
+<td width="45%" align="center" valign="middle">
 
----
+<img src="./assets/workspace.png" width="100%" alt="Developer Workspace"/>
 
-## 👨‍💻 About Me
+</td>
+<td width="55%" valign="middle">
 
-I'm a Full-Stack Web Developer focused on building responsive, dynamic, and database-driven web applications.
+<h1>Abdullah Al-Nahari</h1>
 
-- 💻 Full-Stack Web Development
-- ⚙️ Backend Development with Laravel & PHP
-- 🗄️ MySQL Database Design & Management
-- 🎨 Responsive Frontend Development
-- 🔧 Building Admin Dashboards & CRUD Systems
-- 🚀 Deploying and maintaining web applications
-- 🔐 Background in Cybersecurity
+<h4>Software Developer | Full-Stack Web Developer</h4>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=EC1665&width=400&lines=Building+Digital+Experiences;Software+Development;Full-Stack+Web+Development;E-Commerce+Solutions" alt="Typing Animation"/>
 
-## 🛠️ Tech Stack
+<br/>
 
-### Backend
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<img src="https://img.shields.io/badge/Web_Development-280819?style=for-the-badge&logo=googlechrome&logoColor=FF167D"/>
+<img src="https://img.shields.io/badge/Software-280819?style=for-the-badge&logo=visualstudiocode&logoColor=FF167D"/>
+<img src="https://img.shields.io/badge/E--Commerce-280819?style=for-the-badge&logo=shopify&logoColor=FF167D"/>
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<br/><br/>
 
-### Tools & Environment
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="https://skillicons.dev/icons?i=java,php,laravel,react,nextjs,ts,mysql,docker,linux&theme=dark&perline=9" alt="Technology Stack"/>
 
----
+<br/><br/>
 
-## 🚀 Featured Projects
+<a href="https://www.linkedin.com/in/abdullah-alnahari-5a32a7429">
+<img src="https://img.shields.io/badge/LinkedIn-D60055?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-### 🌐 Tajribati Platform
-A Laravel-based platform for discovering, reviewing, and rating businesses and places.
+<a href="mailto:alnahariabdullah419@gmail.com">
+<img src="https://img.shields.io/badge/Email-D60055?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-**Features:**
-- Ratings & Reviews
-- Place Profiles
-- Admin Dashboard
-- Advertisements Management
-- User Submissions
-- Responsive Design
+<a href="https://matajrna.online">
+<img src="https://img.shields.io/badge/Matajrna-280819?style=for-the-badge&logo=googlechrome&logoColor=FF167D"/>
+</a>
 
-**Technologies:** Laravel, PHP, MySQL, JavaScript, HTML, CSS
+</td>
+</tr>
+</table>
 
----
-
-### 🏢 UXUAN Website
-A bilingual dynamic corporate website for an import and export company.
-
-**Features:**
-- Product & Category Management
-- Admin Dashboard
-- Search Functionality
-- Arabic / English Support
-- SEO Optimization
-- Contact Management
-
-**Technologies:** Laravel, PHP, MySQL, JavaScript, HTML, CSS
-
----
-
-### 🏬 Al Deera Grand Mall
-Responsive commercial mall website with dynamic content management.
-
-**Features:**
-- Arabic / English Support
-- Admin Dashboard
-- Promotional Content Management
-- Contact & Business Inquiry Forms
-- Responsive Interface
-
-**Technologies:** Laravel, PHP, MySQL, JavaScript, HTML, CSS
-
----
-
-## 🎯 Currently Focused On
-
-- Advanced Laravel Development
-- Backend Architecture
-- REST APIs
-- Database Optimization
-- Building scalable Full-Stack applications
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah_Al--Nahari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-alnahari-5a32a7429)
-
-📧 **Email:** alnahariabdullah419@gmail.com
-
----
-
-<p align="center">
-  <b>Build • Solve • Improve • Deploy</b>
-</p>
+<!-- END HERO SECTION -->
