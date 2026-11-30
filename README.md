@@ -52,6 +52,16 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdunahari&amp;bg_color=101012&amp;color=f4efec&amp;line=e52a71&amp;point=f4efec&amp;hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
 </p>
 
+<!-- PREMIUM 3D CONTRIBUTIONS -->
+
+<p align="center">
+  <img
+    src="./profile-3d-contrib/profile-night-view.svg"
+    width="100%"
+    alt="3D GitHub Contributions"
+  />
+</p>
+
 <!-- MAGENTA SNAKE ANIMATION -->
 
 <p align="center">
