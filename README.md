@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/hero.svg"
+       width="100%"
+       alt="Abdullah Al-Nahari"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Abdullah Al-Nahari</h1>
 
 <h3 align="center">
