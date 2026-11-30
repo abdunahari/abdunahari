@@ -25,6 +25,61 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: abdunahari
 
+      - name: Apply Premium Black Theme
+        run: |
+          python3 - <<'PY'
+          import re
+          import colorsys
+          from pathlib import Path
+
+          source = Path("profile-3d-contrib/profile-night-view.svg")
+          target = Path("profile-3d-contrib/profile-premium-black.svg")
+
+          svg = source.read_text(encoding="utf-8")
+
+          def recolor(match):
+              color = match.group(0)
+              value = color[1:]
+
+              if len(value) == 3:
+                  value = "".join(c * 2 for c in value)
+
+              r, g, b = [
+                  int(value[i:i+2], 16) / 255
+                  for i in (0, 2, 4)
+              ]
+
+              h, l, s = colorsys.rgb_to_hls(r, g, b)
+
+              if l < 0.06:
+                  return "#101012"
+
+              if s < 0.12:
+                  return color
+
+              if l > 0.85:
+                  return "#F4EFEC"
+
+              r, g, b = colorsys.hls_to_rgb(
+                  0.94, l, min(s, 0.85)
+              )
+
+              return "#{:02X}{:02X}{:02X}".format(
+                  round(r * 255),
+                  round(g * 255),
+                  round(b * 255)
+              )
+
+          svg = re.sub(
+              r'#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b',
+              recolor,
+              svg
+          )
+
+          target.write_text(svg, encoding="utf-8")
+          print("Premium Black Edition generated")
+          PY
+
       - name: Save 3D Profile
         run: |
           git config user.name "github-actions[bot]"
@@ -35,6 +90,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Update 3D Contributions"
+            git commit -m "Update Premium Black 3D Contributions"
             git push
           fi
