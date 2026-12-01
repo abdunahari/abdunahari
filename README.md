@@ -83,6 +83,16 @@
   />
 </p>
 
+<!-- PREMIUM BLACK LANGUAGE STATISTICS -->
+
+<p align="center">
+  <img
+    src="./assets/language-stats.svg"
+    width="100%"
+    alt="Premium Black Language Statistics"
+  />
+</p>
+
 
 <!-- 07 / THE ACTIVITY -->
 
