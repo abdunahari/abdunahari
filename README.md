@@ -108,7 +108,7 @@
 
 <p align="center">
   <img
-    src="./profile-3d-contrib/profile-night-view.svg"
+    src="./profile-3d-contrib/profile-premium-black.svg"
     width="100%"
     alt="GitHub 3D Contributions"
   />
