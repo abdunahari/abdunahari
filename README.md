@@ -2,6 +2,7 @@
 <!-- ============================================= -->
 <!-- THE DEVELOPER — PREMIUM BLACK EDITION          -->
 <!-- ABDULLAH AL-NAHARI                            -->
+<!-- INDEPENDENT EDITION / VOL. 01                 -->
 <!-- ============================================= -->
 
 
@@ -60,6 +61,57 @@
 </p>
 
 
+<!-- ============================================= -->
+<!-- THE PROJECTS / SELECTED WORKS                 -->
+<!-- ============================================= -->
+
+<p align="center">
+  <img
+    src="./assets/00-projects-title.svg"
+    width="100%"
+    alt="The Projects - Selected Works"
+  />
+</p>
+
+
+<!-- PROJECT 001 / MATAJRNA -->
+
+<p align="center">
+  <a href="https://github.com/abdunahari/matajrna-showcase"><img src="./assets/01-matajrna-showcase.svg" width="100%" alt="MATAJRNA - Multi-Vendor E-Commerce Platform"/></a>
+</p>
+
+
+<!-- PROJECT 002 / UXUAN -->
+
+<p align="center">
+  <a href="https://github.com/abdunahari/uxuan-company-website"><img src="./assets/02-uxuan-company-website.svg" width="100%" alt="UXUAN International Trading Company"/></a>
+</p>
+
+
+<!-- PROJECT 003 / AL DEERA GRAND MALL -->
+
+<p align="center">
+  <a href="https://github.com/abdunahari/al-deera-grand-mall-showcase"><img src="./assets/03-al-deera-grand-mall-showcase.svg" width="100%" alt="Al Deera Grand Mall"/></a>
+</p>
+
+
+<!-- PROJECT 004 / ORGA DESIGN -->
+
+<p align="center">
+  <a href="https://github.com/abdunahari/orga-design-showcase"><img src="./assets/04-orga-design-showcase.svg" width="100%" alt="ORGA Design - Creative Digital Agency"/></a>
+</p>
+
+
+<!-- PROJECT 005 / KONOZ AL-SAEDA -->
+
+<p align="center">
+  <a href="https://github.com/abdunahari/konoz-al-saeda-showcase"><img src="./assets/05-konoz-al-saeda-showcase.svg" width="100%" alt="Konoz Al-Saeda Food Snacks"/></a>
+</p>
+
+
+<!-- END OF SELECTED WORKS -->
+
+
 <!-- 06 / THE NUMBERS -->
 
 <p align="center">
@@ -104,13 +156,13 @@
 </p>
 
 
-<!-- 3D CONTRIBUTIONS -->
+<!-- PREMIUM BLACK 3D CONTRIBUTIONS -->
 
 <p align="center">
   <img
     src="./profile-3d-contrib/profile-premium-black.svg"
     width="100%"
-    alt="GitHub 3D Contributions"
+    alt="Premium Black 3D Contributions"
   />
 </p>
 
@@ -151,6 +203,8 @@
 <p align="center">
   <sub>
     THE DEVELOPER — PREMIUM BLACK EDITION
+    <br/>
+    INDEPENDENT EDITION / VOL. 01
     <br/>
     CODE / CRAFT / BUILD / REPEAT
     <br/><br/>
