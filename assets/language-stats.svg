@@ -12,51 +12,51 @@
 <text x="36" y="124" fill="#F4EFEC" font-family="Georgia,serif" font-size="52">THE LANGUAGES.</text>
 <text x="39" y="157" fill="#D51C60" font-family="Arial" font-size="14" letter-spacing="4">CODE DISTRIBUTION / GITHUB REPOSITORIES</text>
 <path d="M36 174H1164" stroke="#D51C60"/>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#D51C60" stroke-width="48" stroke-dasharray="272.0122 722.5663" stroke-dashoffset="0.0000" transform="rotate(-90 275 340)"/>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#D51C60" stroke-width="48" stroke-dasharray="180.9505 722.5663" stroke-dashoffset="0.0000" transform="rotate(-90 275 340)"/>
 <rect x="510" y="201" width="14" height="14" rx="2" fill="#D51C60"/>
 <text x="540" y="215" fill="#F4EFEC" font-family="Arial" font-size="18">Vue</text>
 <rect x="770" y="204" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="204" width="97.88" height="7" rx="3" fill="#D51C60"/>
-<text x="1140" y="215" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">37.65%</text>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#FF5796" stroke-width="48" stroke-dasharray="165.8196 722.5663" stroke-dashoffset="-272.0122" transform="rotate(-90 275 340)"/>
+<rect x="770" y="204" width="65.11" height="7" rx="3" fill="#D51C60"/>
+<text x="1140" y="215" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">25.04%</text>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#FF5796" stroke-width="48" stroke-dasharray="173.2271 722.5663" stroke-dashoffset="-180.9505" transform="rotate(-90 275 340)"/>
 <rect x="510" y="239" width="14" height="14" rx="2" fill="#FF5796"/>
-<text x="540" y="253" fill="#F4EFEC" font-family="Arial" font-size="18">TypeScript</text>
+<text x="540" y="253" fill="#F4EFEC" font-family="Arial" font-size="18">Blade</text>
 <rect x="770" y="242" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="242" width="59.67" height="7" rx="3" fill="#FF5796"/>
-<text x="1140" y="253" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">22.95%</text>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#901342" stroke-width="48" stroke-dasharray="162.6919 722.5663" stroke-dashoffset="-437.8318" transform="rotate(-90 275 340)"/>
+<rect x="770" y="242" width="62.33" height="7" rx="3" fill="#FF5796"/>
+<text x="1140" y="253" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">23.97%</text>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#901342" stroke-width="48" stroke-dasharray="150.6095 722.5663" stroke-dashoffset="-354.1776" transform="rotate(-90 275 340)"/>
 <rect x="510" y="277" width="14" height="14" rx="2" fill="#901342"/>
 <text x="540" y="291" fill="#F4EFEC" font-family="Arial" font-size="18">PHP</text>
 <rect x="770" y="280" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="280" width="58.54" height="7" rx="3" fill="#901342"/>
-<text x="1140" y="291" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">22.52%</text>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#F3A4C3" stroke-width="48" stroke-dasharray="66.4996 722.5663" stroke-dashoffset="-600.5237" transform="rotate(-90 275 340)"/>
+<rect x="770" y="280" width="54.19" height="7" rx="3" fill="#901342"/>
+<text x="1140" y="291" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">20.84%</text>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#F3A4C3" stroke-width="48" stroke-dasharray="110.3081 722.5663" stroke-dashoffset="-504.7871" transform="rotate(-90 275 340)"/>
 <rect x="510" y="315" width="14" height="14" rx="2" fill="#F3A4C3"/>
-<text x="540" y="329" fill="#F4EFEC" font-family="Arial" font-size="18">Blade</text>
+<text x="540" y="329" fill="#F4EFEC" font-family="Arial" font-size="18">TypeScript</text>
 <rect x="770" y="318" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="318" width="23.93" height="7" rx="3" fill="#F3A4C3"/>
-<text x="1140" y="329" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">9.20%</text>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#71324E" stroke-width="48" stroke-dasharray="42.2419 722.5663" stroke-dashoffset="-667.0233" transform="rotate(-90 275 340)"/>
+<rect x="770" y="318" width="39.69" height="7" rx="3" fill="#F3A4C3"/>
+<text x="1140" y="329" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">15.27%</text>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#71324E" stroke-width="48" stroke-dasharray="61.0624 722.5663" stroke-dashoffset="-615.0952" transform="rotate(-90 275 340)"/>
 <rect x="510" y="353" width="14" height="14" rx="2" fill="#71324E"/>
-<text x="540" y="367" fill="#F4EFEC" font-family="Arial" font-size="18">Java</text>
+<text x="540" y="367" fill="#F4EFEC" font-family="Arial" font-size="18">CSS</text>
 <rect x="770" y="356" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="356" width="15.20" height="7" rx="3" fill="#71324E"/>
-<text x="1140" y="367" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">5.85%</text>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#B86B8C" stroke-width="48" stroke-dasharray="12.1514 722.5663" stroke-dashoffset="-709.2653" transform="rotate(-90 275 340)"/>
+<rect x="770" y="356" width="21.97" height="7" rx="3" fill="#71324E"/>
+<text x="1140" y="367" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">8.45%</text>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#B86B8C" stroke-width="48" stroke-dasharray="28.1006 722.5663" stroke-dashoffset="-676.1576" transform="rotate(-90 275 340)"/>
 <rect x="510" y="391" width="14" height="14" rx="2" fill="#B86B8C"/>
-<text x="540" y="405" fill="#F4EFEC" font-family="Arial" font-size="18">CSS</text>
+<text x="540" y="405" fill="#F4EFEC" font-family="Arial" font-size="18">Java</text>
 <rect x="770" y="394" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="394" width="4.37" height="7" rx="3" fill="#B86B8C"/>
-<text x="1140" y="405" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">1.68%</text>
-<circle cx="275" cy="340" r="115" fill="none" stroke="#E775A5" stroke-width="48" stroke-dasharray="1.1497 722.5663" stroke-dashoffset="-721.4166" transform="rotate(-90 275 340)"/>
+<rect x="770" y="394" width="10.11" height="7" rx="3" fill="#B86B8C"/>
+<text x="1140" y="405" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">3.89%</text>
+<circle cx="275" cy="340" r="115" fill="none" stroke="#E775A5" stroke-width="48" stroke-dasharray="18.3081 722.5663" stroke-dashoffset="-704.2582" transform="rotate(-90 275 340)"/>
 <rect x="510" y="429" width="14" height="14" rx="2" fill="#E775A5"/>
 <text x="540" y="443" fill="#F4EFEC" font-family="Arial" font-size="18">JavaScript</text>
 <rect x="770" y="432" width="260" height="7" rx="3" fill="#292329"/>
-<rect x="770" y="432" width="0.41" height="7" rx="3" fill="#E775A5"/>
-<text x="1140" y="443" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">0.16%</text>
+<rect x="770" y="432" width="6.59" height="7" rx="3" fill="#E775A5"/>
+<text x="1140" y="443" text-anchor="end" fill="#F4EFEC" font-family="Arial" font-size="18">2.53%</text>
 <text x="275" y="335" text-anchor="middle" fill="#F4EFEC" font-family="Georgia" font-size="36">7</text>
 <text x="275" y="363" text-anchor="middle" fill="#D51C60" font-family="Arial" font-size="12" letter-spacing="3">LANGUAGES</text>
 <path d="M36 510H1164" stroke="#51444A"/>
-<text x="36" y="532" fill="#F4EFEC" font-family="Arial" font-size="11" letter-spacing="2">4 REPOSITORIES / CODE BYTES</text>
+<text x="36" y="532" fill="#F4EFEC" font-family="Arial" font-size="11" letter-spacing="2">7 REPOSITORIES / CODE BYTES</text>
 <text x="1164" y="532" text-anchor="end" fill="#D51C60" font-family="Arial" font-size="11" letter-spacing="2">PREMIUM BLACK EDITION</text>
 </svg>
