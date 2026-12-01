@@ -96,12 +96,10 @@
 
 <!-- 07 / THE ACTIVITY -->
 
+<img width="100%" src="./assets/activity-title.svg" alt="THE ACTIVITY" />
+
 <p align="center">
-  <img
-    src="./assets/07-the-activity.svg"
-    width="100%"
-    alt="The Activity"
-  />
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="Premium Black 3D Contributions" width="100%" />
 </p>
 
 
