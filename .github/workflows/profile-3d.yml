@@ -1,8 +1,9 @@
+
 name: Premium Black Edition - 3D Contributions
 
 on:
   schedule:
-    - cron: "0 1 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,20 +18,340 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Generate 3D Contribution Graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Generate Premium Black 3D Contributions
         env:
-          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS }}
-          USERNAME: ${{ github.repository_owner }}
-          MAX_REPOS: 100
-
-      - name: Commit generated files
+          PROFILE_STATS: ${{ secrets.PROFILE_STATS }}
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
-          git add -A
-          if git commit -m "update 3d contribution graph"; then
-            git push
+          python3 - <<'PY'
+          import os
+          import json
+          import math
+          import urllib.request
+
+          from pathlib import Path
+          from datetime import date
+          import xml.etree.ElementTree as ET
+
+          USERNAME = "abdunahari"
+          TOKEN = os.environ["PROFILE_STATS"]
+
+          if not TOKEN:
+              raise RuntimeError("PROFILE_STATS is missing")
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays {
+                      date
+                      contributionCount
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({
+                  "query": query,
+                  "variables": {
+                      "login": USERNAME
+                  }
+              }).encode("utf-8"),
+              headers={
+                  "Authorization": f"Bearer {TOKEN}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "Premium-Black-Edition"
+              },
+              method="POST"
+          )
+
+          with urllib.request.urlopen(
+              request, timeout=60
+          ) as response:
+              result = json.load(response)
+
+          if result.get("errors"):
+              raise RuntimeError(result["errors"])
+
+          calendar = result["data"]["user"][
+              "contributionsCollection"
+          ]["contributionCalendar"]
+
+          weeks = calendar["weeks"]
+          total = calendar["totalContributions"]
+
+          days = [
+              day
+              for week in weeks
+              for day in week["contributionDays"]
+          ]
+
+          active_days = sum(
+              d["contributionCount"] > 0
+              for d in days
+          )
+
+          best_day = max(
+              (d["contributionCount"] for d in days),
+              default=0
+          )
+
+          width = 1200
+          height = 620
+
+          svg = [
+              '<svg xmlns="http://www.w3.org/2000/svg" '
+              'width="1200" height="620" '
+              'viewBox="0 0 1200 620">',
+
+              '<defs>',
+
+              '<pattern id="paper" width="5" height="5" '
+              'patternUnits="userSpaceOnUse">',
+
+              '<path d="M0 0L5 5" stroke="#ffffff" '
+              'stroke-opacity=".025"/>',
+
+              '</pattern>',
+
+              '<linearGradient id="background" '
+              'x1="0" y1="0" x2="1" y2="1">',
+
+              '<stop offset="0%" stop-color="#181417"/>',
+              '<stop offset="100%" stop-color="#09090B"/>',
+
+              '</linearGradient>',
+
+              '</defs>',
+
+              '<rect width="1200" height="620" '
+              'fill="url(#background)"/>',
+
+              '<rect width="1200" height="620" '
+              'fill="url(#paper)"/>',
+
+              '<rect x="12" y="12" width="1176" height="596" '
+              'fill="none" stroke="#51444A"/>',
+
+              '<text x="36" y="43" fill="#F4EFEC" '
+              'font-family="Arial" font-size="13" '
+              'letter-spacing="4">'
+              'THE DEVELOPER / GITHUB ACTIVITY</text>',
+
+              '<path d="M36 62H1164" stroke="#51444A"/>',
+
+              '<text x="36" y="125" fill="#F4EFEC" '
+              'font-family="Georgia,serif" font-size="52">'
+              'THE CONTRIBUTIONS.</text>',
+
+              '<text x="39" y="156" fill="#D51C60" '
+              'font-family="Arial" font-size="13" '
+              'letter-spacing="4">'
+              'THE DIGITAL FOOTPRINT / 3D CALENDAR</text>',
+
+              '<path d="M36 175H1164" stroke="#D51C60"/>'
+          ]
+
+          def polygon(points, color):
+              p = " ".join(
+                  f"{x:.2f},{y:.2f}"
+                  for x, y in points
+              )
+
+              return (
+                  f'<polygon points="{p}" '
+                  f'fill="{color}" '
+                  'stroke="#100B0E" stroke-width=".7"/>'
+              )
+
+          cells = []
+
+          for week_index, week in enumerate(weeks):
+              for day in week["contributionDays"]:
+
+                  count = day["contributionCount"]
+
+                  row = (
+                      date.fromisoformat(
+                          day["date"]
+                      ).weekday() + 1
+                  ) % 7
+
+                  x = (
+                      85
+                      + week_index * 17.5
+                      + row * 11
+                  )
+
+                  y = (
+                      315
+                      + week_index * 1.6
+                      - row * 10
+                  )
+
+                  cells.append(
+                      (y, x, count, day["date"])
+                  )
+
+          cells.sort()
+
+          for y, x, count, day_date in cells:
+
+              if count == 0:
+                  h = 3
+                  top = "#351522"
+                  front = "#241018"
+                  side = "#190D14"
+
+              else:
+                  h = 8 + (
+                      65 * math.log1p(count)
+                      / math.log1p(max(best_day, 1))
+                  )
+
+                  ratio = count / max(best_day, 1)
+
+                  if ratio <= .25:
+                      top = "#80133D"
+                      front = "#58102B"
+                      side = "#370C1E"
+
+                  elif ratio <= .50:
+                      top = "#B91B55"
+                      front = "#80133D"
+                      side = "#4D102A"
+
+                  elif ratio <= .75:
+                      top = "#D51C60"
+                      front = "#A01849"
+                      side = "#701139"
+
+                  else:
+                      top = "#FF83B1"
+                      front = "#D51C60"
+                      side = "#901342"
+
+              a = (x, y)
+              b = (x + 17.5, y + 1.6)
+              c = (x + 28.5, y - 8.4)
+              d = (x + 11, y - 10)
+
+              at = (a[0], a[1] - h)
+              bt = (b[0], b[1] - h)
+              ct = (c[0], c[1] - h)
+              dt = (d[0], d[1] - h)
+
+              svg.append("<g>")
+
+              svg.append(
+                  f"<title>{day_date}: "
+                  f"{count} contributions</title>"
+              )
+
+              svg.append(
+                  polygon([at, bt, b, a], front)
+              )
+
+              svg.append(
+                  polygon([bt, ct, c, b], side)
+              )
+
+              svg.append(
+                  polygon([at, dt, ct, bt], top)
+              )
+
+              svg.append("</g>")
+
+          svg.append(
+              '<path d="M36 475H1164" stroke="#51444A"/>'
+          )
+
+          stats = [
+              ("CONTRIBUTIONS", total),
+              ("ACTIVE DAYS", active_days),
+              ("BEST DAY", best_day),
+              ("DAYS TRACKED", len(days))
+          ]
+
+          for i, (label, value) in enumerate(stats):
+
+              x = 40 + i * 290
+
+              svg.append(
+                  f'<text x="{x}" y="526" '
+                  'fill="#F4EFEC" font-family="Georgia" '
+                  f'font-size="36">{value}</text>'
+              )
+
+              svg.append(
+                  f'<text x="{x}" y="548" '
+                  'fill="#D51C60" font-family="Arial" '
+                  f'font-size="12" letter-spacing="2">'
+                  f'{label}</text>'
+              )
+
+          svg.extend([
+              '<path d="M36 570H1164" stroke="#51444A"/>',
+
+              '<text x="36" y="593" fill="#F4EFEC" '
+              'font-family="Arial" font-size="11" '
+              'letter-spacing="2">'
+              'CODE / CRAFT / BUILD / REPEAT</text>',
+
+              '<text x="1164" y="593" fill="#D51C60" '
+              'text-anchor="end" font-family="Arial" '
+              'font-size="11" letter-spacing="2">'
+              'PREMIUM BLACK EDITION</text>',
+
+              '</svg>'
+          ])
+
+          output = Path(
+              "profile-3d-contrib/profile-premium-black.svg"
+          )
+
+          output.parent.mkdir(
+              parents=True,
+              exist_ok=True
+          )
+
+          content = "\n".join(svg)
+
+          ET.fromstring(content)
+
+          output.write_text(
+              content,
+              encoding="utf-8"
+          )
+
+          print("Premium Black 3D generated successfully")
+          print("Total contributions:", total)
+          print("Active days:", active_days)
+
+          PY
+
+      - name: Verify generated file
+        run: |
+          test -s profile-3d-contrib/profile-premium-black.svg
+
+      - name: Save Premium Black Contributions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile-3d-contrib/profile-premium-black.svg
+
+          if git diff --cached --quiet; then
+            echo "No changes"
           else
-            echo "No changes to commit"
+            git commit -m "Update Premium Black 3D Contributions"
+            git pull --rebase origin main
+            git push
           fi
