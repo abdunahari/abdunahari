@@ -70,18 +70,17 @@
   />
 </p>
 
+
+<!-- GITHUB STATISTICS -->
+
 <p align="center">
   <img
-    width="48%"
+    width="70%"
     src="https://github-readme-stats.vercel.app/api?username=abdunahari&amp;show_icons=true&amp;bg_color=101012&amp;title_color=D51C60&amp;icon_color=FF83B1&amp;text_color=F4EFEC&amp;hide_border=true&amp;include_all_commits=true"
     alt="GitHub Statistics"
   />
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdunahari&amp;layout=compact&amp;bg_color=101012&amp;title_color=D51C60&amp;text_color=F4EFEC&amp;hide_border=true&amp;langs_count=8"
-    alt="Most Used Languages"
-  />
 </p>
+
 
 <!-- PREMIUM BLACK LANGUAGE STATISTICS -->
 
@@ -96,20 +95,22 @@
 
 <!-- 07 / THE ACTIVITY -->
 
-<img width="100%" src="./assets/activity-title.svg" alt="THE ACTIVITY" />
-
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="Premium Black 3D Contributions" width="100%" />
+  <img
+    src="./assets/07-the-activity.svg"
+    width="100%"
+    alt="The Activity"
+  />
 </p>
 
 
-<!-- PREMIUM BLACK 3D CONTRIBUTIONS -->
+<!-- 3D CONTRIBUTIONS -->
 
 <p align="center">
   <img
-    src="./profile-3d-contrib/profile-premium-black.svg"
+    src="./profile-3d-contrib/profile-night-view.svg"
     width="100%"
-    alt="Premium Black 3D Contributions"
+    alt="GitHub 3D Contributions"
   />
 </p>
 
@@ -139,19 +140,9 @@
 <!-- SOCIAL LINKS -->
 
 <p align="center">
-
-  <a href="https://github.com/abdunahari?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-101012?style=for-the-badge&amp;logo=github&amp;logoColor=F4EFEC" alt="Repositories"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/abdullah-alnahari-5a32a7429">
-    <img src="https://img.shields.io/badge/LINKEDIN-D51C60?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FFFFFF" alt="LinkedIn"/>
-  </a>
-
-  <a href="mailto:alnahariabdullah419@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-101012?style=for-the-badge&amp;logo=gmail&amp;logoColor=D51C60" alt="Email"/>
-  </a>
-
+  <a href="https://github.com/abdunahari?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-101012?style=for-the-badge&amp;logo=github&amp;logoColor=F4EFEC" alt="Repositories"/></a>
+  <a href="https://www.linkedin.com/in/abdullah-alnahari-5a32a7429"><img src="https://img.shields.io/badge/LINKEDIN-D51C60?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FFFFFF" alt="LinkedIn"/></a>
+  <a href="mailto:alnahariabdullah419@gmail.com"><img src="https://img.shields.io/badge/EMAIL-101012?style=for-the-badge&amp;logo=gmail&amp;logoColor=D51C60" alt="Email"/></a>
 </p>
 
 
@@ -168,4 +159,6 @@
 </p>
 
 
-<!-- END OF THE PREMIUM BLACK EDITION -->
+<!-- ============================================= -->
+<!-- END OF THE PREMIUM BLACK EDITION              -->
+<!-- ============================================= -->
